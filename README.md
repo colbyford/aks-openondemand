@@ -203,7 +203,7 @@ kubectl -n "$NS" create secret generic ondemand-munge \
 rm "$MUNGE_FILE"
 ```
 
-Then add this to `deployment.local.yaml` and run the same `helm upgrade`:
+Then add this to `deployment.local.yaml`, and run the same `helm upgrade`:
 
 ```yaml
 slurm:
